@@ -3,6 +3,7 @@ site_description: Communauté IT en Flat-File CI/CD
 site_author: Arda S.
 theme:
   name: material
+  font: false
 nav:
   - Accueil: index.md
   - Articles:
