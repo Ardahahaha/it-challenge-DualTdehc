@@ -1,0 +1,1794 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Communauté IT en Flat-File CI/CD">
+      
+      
+        <meta name="author" content="Arda S.">
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>🔄 CI/CD Pipeline - DualTech.1V1 - DualTech.1V1</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#cicd-pipeline-dualtech1v1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="DualTech.1V1" class="md-header__button md-logo" aria-label="DualTech.1V1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            DualTech.1V1
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              🔄 CI/CD Pipeline - DualTech.1V1
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="DualTech.1V1" class="md-nav__button md-logo" aria-label="DualTech.1V1" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    DualTech.1V1
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accueil
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Articles
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Articles
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../content/exemple/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exemple
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pipeline-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pipeline Architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-repository-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Repository Setup
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Repository Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-branch-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Branch Strategy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-branch-protection-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Branch Protection Rules
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-automated-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Automated Testing
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Automated Testing">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-github-actions-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 GitHub Actions Workflow
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-local-pre-commit-hooks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Local Pre-commit Hooks
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-preview-deployments-pull-requests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Preview Deployments (Pull Requests)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Preview Deployments (Pull Requests)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-automatic-preview-on-pr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Automatic Preview on PR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-preview-environment-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Preview Environment Variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-preview-testing-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Preview Testing Checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-database-migration-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Database Migration Pipeline
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Database Migration Pipeline">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-migration-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Migration Strategy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-safe-migration-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Safe Migration Practices
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-migration-deployment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Migration Deployment
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-production-deployment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Production Deployment
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Production Deployment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-deployment-trigger" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Deployment Trigger
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-production-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Production Checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-automated-smoke-tests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Automated Smoke Tests
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-monitoring-observability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Monitoring &amp; Observability
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Monitoring &amp; Observability">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-application-monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Application Monitoring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-database-monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Database Monitoring
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-alerting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Alerting
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-secrets-management" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Secrets Management
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Secrets Management">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-github-secrets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 GitHub Secrets
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72-vercel-environment-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 Vercel Environment Variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-performance-benchmarks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Performance Benchmarks
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Performance Benchmarks">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81-target-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 Target Metrics
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-performance-testing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Performance Testing
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-deployment-frequency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Deployment Frequency
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Deployment Frequency">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91-target-cadence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 Target Cadence
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92-deployment-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 Deployment Windows
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-rollback-procedures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Rollback Procedures
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-documentation-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Documentation Requirements
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Documentation Requirements">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-required-documentation-for-deployments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 Required Documentation for Deployments
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-deployment-runbook" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.2 Deployment Runbook
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-compliance-audit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Compliance &amp; Audit
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Compliance &amp; Audit">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-audit-logging" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1 Audit Logging
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122-change-approval-process" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.2 Change Approval Process
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-disaster-recovery" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Disaster Recovery
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Disaster Recovery">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131-backup-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.1 Backup Strategy
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132-recovery-time-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.2 Recovery Time Objectives
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-success-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Success Metrics
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Success Metrics">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#141-cicd-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1 CI/CD Performance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#142-quality-metrics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2 Quality Metrics
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-continuous-improvement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Continuous Improvement
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="15. Continuous Improvement">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#151-monthly-review" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.1 Monthly Review
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#152-quarterly-goals" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15.2 Quarterly Goals
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#appendix-cicd-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Appendix: CI/CD Checklist
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Appendix: CI/CD Checklist">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pre-deployment-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pre-Deployment Checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#post-deployment-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Post-Deployment Checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#support-resources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Support &amp; Resources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="cicd-pipeline-dualtech1v1">🔄 CI/CD Pipeline - DualTech.1V1</h1>
+<h2 id="overview">Overview</h2>
+<p>This document describes the Continuous Integration and Continuous Deployment (CI/CD) pipeline for DualTech.1V1, including automated testing, preview deployments, database migrations, and production releases.</p>
+<hr />
+<h2 id="pipeline-architecture">Pipeline Architecture</h2>
+<pre><code>┌─────────────┐
+│   Push to   │
+│   GitHub    │
+└──────┬──────┘
+       │
+       ▼
+┌─────────────────────────────────┐
+│  GitHub Actions / Vercel        │
+│  - Lint &amp; Type Check            │
+│  - Unit Tests                   │
+│  - Build Next.js                │
+└──────────────┬──────────────────┘
+               │
+               ├─────────────┬─────────────┐
+               │             │             │
+               ▼             ▼             ▼
+         ┌─────────┐   ┌──────────┐   ┌─────────┐
+         │ Preview │   │ Staging  │   │  Prod   │
+         │ (PRs)   │   │ (main)   │   │ (merge) │
+         └─────────┘   └──────────┘   └─────────┘
+               │             │             │
+               ▼             ▼             ▼
+         ┌─────────────────────────────────────┐
+         │  Automated Post-Deploy Checks       │
+         │  - Health endpoints                 │
+         │  - Database connectivity            │
+         │  - Smoke tests                      │
+         └─────────────────────────────────────┘
+</code></pre>
+<hr />
+<h2 id="1-repository-setup">1. Repository Setup</h2>
+<h3 id="11-branch-strategy">1.1 Branch Strategy</h3>
+<pre><code class="language-bash">main          # Production branch (protected)
+  ├── develop # Staging branch
+  └── feature/* # Feature branches
+</code></pre>
+<h3 id="12-branch-protection-rules">1.2 Branch Protection Rules</h3>
+<pre><code class="language-bash"># GitHub Settings &gt; Branches &gt; Add rule
+
+Branch: main
+☑ Require pull request reviews (1 approval)
+☑ Require status checks to pass
+  - build
+  - lint
+  - type-check
+  - test
+☑ Require branches to be up to date
+☑ Require conversation resolution
+☐ Allow force pushes (DISABLED)
+☐ Allow deletions (DISABLED)
+</code></pre>
+<hr />
+<h2 id="2-automated-testing">2. Automated Testing</h2>
+<h3 id="21-github-actions-workflow">2.1 GitHub Actions Workflow</h3>
+<p><strong><code>.github/workflows/ci.yml</code></strong></p>
+<pre><code class="language-yaml">name: CI Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run ESLint
+        run: npm run lint
+
+  type-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript Check
+        run: npx tsc --noEmit
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
+        env:
+          NODE_ENV: test
+
+  build:
+    runs-on: ubuntu-latest
+    needs: [lint, type-check, test]
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: build
+          path: .next/
+          retention-days: 1
+</code></pre>
+<h3 id="22-local-pre-commit-hooks">2.2 Local Pre-commit Hooks</h3>
+<p><strong><code>.husky/pre-commit</code></strong></p>
+<pre><code class="language-bash">#!/bin/sh
+. &quot;$(dirname &quot;$0&quot;)/_/husky.sh&quot;
+
+# Run linting
+npm run lint
+
+# Run type checking
+npx tsc --noEmit
+
+# Run tests on changed files
+npm test -- --bail --findRelatedTests
+</code></pre>
+<p><strong>Setup:</strong></p>
+<pre><code class="language-bash">npm install -D husky
+npx husky install
+npx husky add .husky/pre-commit &quot;npm run lint &amp;&amp; npx tsc --noEmit&quot;
+</code></pre>
+<hr />
+<h2 id="3-preview-deployments-pull-requests">3. Preview Deployments (Pull Requests)</h2>
+<h3 id="31-automatic-preview-on-pr">3.1 Automatic Preview on PR</h3>
+<pre><code class="language-bash"># Vercel automatically deploys PRs to preview URLs
+# Example: https://dualtech-pr-123.vercel.app
+
+# Each PR gets:
+- Unique preview URL
+- Isolated environment
+- Full functionality (connects to staging DB)
+- Comment on PR with deployment URL
+</code></pre>
+<h3 id="32-preview-environment-variables">3.2 Preview Environment Variables</h3>
+<pre><code class="language-bash"># Vercel Dashboard &gt; Project &gt; Settings &gt; Environment Variables
+
+# Preview environment:
+NEXT_PUBLIC_SUPABASE_URL = https://staging-project.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY = staging-anon-key
+SUPABASE_SERVICE_ROLE_KEY = staging-service-role-key
+BETTER_AUTH_SECRET = staging-secret
+BETTER_AUTH_URL = https://dualtech-pr-*.vercel.app
+LOG_LEVEL = debug
+</code></pre>
+<h3 id="33-preview-testing-checklist">3.3 Preview Testing Checklist</h3>
+<pre><code class="language-bash"># Automated checks (add to GitHub Actions)
+- [ ] Build succeeds
+- [ ] All pages load without errors
+- [ ] API routes return expected status codes
+- [ ] Database connectivity works
+- [ ] Authentication flow functional
+
+# Manual checks (reviewer)
+- [ ] UI changes look correct
+- [ ] New features work as expected
+- [ ] No console errors
+- [ ] Mobile responsive
+- [ ] Performance acceptable
+</code></pre>
+<hr />
+<h2 id="4-database-migration-pipeline">4. Database Migration Pipeline</h2>
+<h3 id="41-migration-strategy">4.1 Migration Strategy</h3>
+<pre><code class="language-bash"># Migrations run in order:
+1. Create migration file: supabase/migrations/YYYYMMDDHHMMSS_description.sql
+2. Test locally: supabase db reset
+3. Commit to version control
+4. Apply to staging: Supabase CLI or manual in SQL Editor
+5. Verify staging works
+6. Apply to production: Supabase CLI or manual in SQL Editor
+7. Monitor production
+</code></pre>
+<h3 id="42-safe-migration-practices">4.2 Safe Migration Practices</h3>
+<pre><code class="language-sql">-- ✅ GOOD: Backward compatible
+ALTER TABLE profiles ADD COLUMN IF NOT EXISTS bio TEXT;
+
+-- ✅ GOOD: Safe index creation
+CREATE INDEX CONCURRENTLY IF NOT EXISTS idx_messages_room_time 
+ON messages(room_id, created_at DESC);
+
+-- ✅ GOOD: Nullable new columns
+ALTER TABLE users ADD COLUMN level INT DEFAULT 0;
+
+-- ❌ BAD: Breaking change
+ALTER TABLE profiles DROP COLUMN username; -- DON'T DO THIS
+
+-- ❌ BAD: Blocks writes
+CREATE INDEX idx_messages ON messages(room_id); -- Missing CONCURRENTLY
+
+-- ❌ BAD: No default for required column
+ALTER TABLE profiles ADD COLUMN required_field TEXT NOT NULL; -- FAILS
+</code></pre>
+<h3 id="43-migration-deployment">4.3 Migration Deployment</h3>
+<p><strong>GitHub Actions for Migrations:</strong></p>
+<pre><code class="language-yaml"># .github/workflows/deploy-migrations.yml
+name: Deploy Migrations
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Environment to deploy to'
+        required: true
+        type: choice
+        options:
+          - staging
+          - production
+
+jobs:
+  deploy-migration:
+    runs-on: ubuntu-latest
+    environment: ${{ github.event.inputs.environment }}
+
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Setup Supabase CLI
+        run: |
+          npm install -g supabase
+
+      - name: Deploy to Supabase
+        run: |
+          supabase link --project-ref ${{ secrets.SUPABASE_PROJECT_REF }}
+          supabase db push
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+
+      - name: Verify Migration
+        run: |
+          # Add verification queries
+          supabase db remote exec &quot;SELECT version FROM supabase_migrations.schema_migrations ORDER BY version DESC LIMIT 1;&quot;
+</code></pre>
+<hr />
+<h2 id="5-production-deployment">5. Production Deployment</h2>
+<h3 id="51-deployment-trigger">5.1 Deployment Trigger</h3>
+<pre><code class="language-bash"># Automatic on merge to main
+1. PR approved and merged to main
+2. GitHub Actions runs CI pipeline
+3. Vercel detects push to main
+4. Vercel builds and deploys to production
+5. Automated health checks run
+6. Deployment marked as success/failure
+</code></pre>
+<h3 id="52-production-checklist">5.2 Production Checklist</h3>
+<pre><code class="language-bash"># Pre-deployment
+- [ ] All tests passing
+- [ ] PR approved by 1+ reviewers
+- [ ] Database migrations tested on staging
+- [ ] Environment variables configured
+- [ ] Rollback plan documented
+- [ ] Team notified of deployment time
+
+# During deployment
+- [ ] Monitor deployment logs
+- [ ] Watch error rates in real-time
+- [ ] Check database connection pool
+
+# Post-deployment (15 minutes)
+- [ ] Smoke test critical paths
+- [ ] Verify realtime working
+- [ ] Check API response times
+- [ ] Monitor error logs
+- [ ] Verify database queries performing well
+</code></pre>
+<h3 id="53-automated-smoke-tests">5.3 Automated Smoke Tests</h3>
+<p><strong><code>.github/workflows/smoke-test.yml</code></strong></p>
+<pre><code class="language-yaml">name: Smoke Tests
+
+on:
+  deployment_status:
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    if: github.event.deployment_status.state == 'success'
+
+    steps:
+      - name: Test Homepage
+        run: |
+          curl -f https://dualtech1v1.com || exit 1
+
+      - name: Test API Health
+        run: |
+          curl -f https://dualtech1v1.com/api/health || exit 1
+
+      - name: Test Stats Endpoint
+        run: |
+          STATUS=$(curl -s -o /dev/null -w &quot;%{http_code}&quot; https://dualtech1v1.com/api/supabase/stats)
+          if [ $STATUS -ne 401 ] &amp;&amp; [ $STATUS -ne 200 ]; then
+            exit 1
+          fi
+
+      - name: Test Database Connection
+        run: |
+          curl -f https://dualtech1v1.com/api/supabase/rooms || exit 1
+
+      - name: Notify on Failure
+        if: failure()
+        uses: 8398a7/action-slack@v3
+        with:
+          status: failure
+          text: 'Smoke tests failed after deployment!'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK }}
+</code></pre>
+<hr />
+<h2 id="6-monitoring-observability">6. Monitoring &amp; Observability</h2>
+<h3 id="61-application-monitoring">6.1 Application Monitoring</h3>
+<pre><code class="language-bash"># Vercel Analytics
+- Page views
+- Load times (Web Vitals)
+- Error rates
+- Function invocations
+- Bandwidth usage
+
+# Custom Metrics Endpoint
+GET /api/observability/metrics
+{
+  &quot;avgLatencies&quot;: {
+    &quot;/api/supabase/messages&quot;: 45,
+    &quot;/api/supabase/matches&quot;: 67,
+    &quot;/api/supabase/stats&quot;: 123
+  },
+  &quot;percentiles&quot;: {
+    &quot;/api/supabase/messages&quot;: {
+      &quot;p50&quot;: 42,
+      &quot;p95&quot;: 89,
+      &quot;p99&quot;: 156
+    }
+  },
+  &quot;errorCounts&quot;: 3
+}
+</code></pre>
+<h3 id="62-database-monitoring">6.2 Database Monitoring</h3>
+<pre><code class="language-bash"># Supabase Dashboard &gt; Reports
+
+Monitor:
+- Query performance (slow queries)
+- Database size growth
+- Connection pool usage
+- Realtime connections
+- API request volume
+- Error rates
+</code></pre>
+<h3 id="63-alerting">6.3 Alerting</h3>
+<p><strong>Vercel Deployment Notifications:</strong></p>
+<pre><code class="language-bash"># Vercel Dashboard &gt; Project &gt; Settings &gt; Notifications
+
+Configure:
+- Deployment Started
+- Deployment Ready
+- Deployment Failed
+- Deployment Error
+
+Send to:
+- Email
+- Slack webhook
+- Discord webhook
+</code></pre>
+<p><strong>Custom Alerts (GitHub Actions):</strong></p>
+<pre><code class="language-yaml"># .github/workflows/health-check.yml
+name: Health Check
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'  # Every 15 minutes
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Production Health
+        run: |
+          RESPONSE=$(curl -s -o /dev/null -w &quot;%{http_code}&quot; https://dualtech1v1.com)
+          if [ $RESPONSE -ne 200 ]; then
+            echo &quot;Production is down! Status: $RESPONSE&quot;
+            exit 1
+          fi
+
+      - name: Alert on Failure
+        if: failure()
+        uses: 8398a7/action-slack@v3
+        with:
+          status: failure
+          text: '🚨 Production health check failed!'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK }}
+</code></pre>
+<hr />
+<h2 id="7-secrets-management">7. Secrets Management</h2>
+<h3 id="71-github-secrets">7.1 GitHub Secrets</h3>
+<pre><code class="language-bash"># GitHub Repository &gt; Settings &gt; Secrets and variables &gt; Actions
+
+Required secrets:
+- NEXT_PUBLIC_SUPABASE_URL
+- NEXT_PUBLIC_SUPABASE_ANON_KEY
+- SUPABASE_SERVICE_ROLE_KEY (for migrations)
+- SUPABASE_ACCESS_TOKEN (for Supabase CLI)
+- BETTER_AUTH_SECRET
+- SLACK_WEBHOOK_URL (optional, for alerts)
+- VERCEL_TOKEN (for Vercel API)
+- VERCEL_ORG_ID
+- VERCEL_PROJECT_ID
+</code></pre>
+<h3 id="72-vercel-environment-variables">7.2 Vercel Environment Variables</h3>
+<pre><code class="language-bash"># Vercel Dashboard &gt; Project &gt; Settings &gt; Environment Variables
+
+# Separate values for:
+- Production (secure, real data)
+- Preview (staging DB, debug mode)
+- Development (local .env.local)
+
+# Security:
+- Mark sensitive variables as &quot;Encrypted&quot;
+- Use separate credentials per environment
+- Rotate secrets quarterly
+- Never log SUPABASE_SERVICE_ROLE_KEY
+</code></pre>
+<hr />
+<h2 id="8-performance-benchmarks">8. Performance Benchmarks</h2>
+<h3 id="81-target-metrics">8.1 Target Metrics</h3>
+<pre><code class="language-bash"># API Response Times (p95)
+- GET /api/supabase/messages: &lt; 100ms
+- POST /api/supabase/messages: &lt; 150ms
+- GET /api/supabase/matches: &lt; 200ms
+- POST /api/supabase/matches: &lt; 250ms
+- GET /api/supabase/stats: &lt; 300ms
+
+# Realtime Latency
+- Event send → receive: &lt; 150ms
+
+# Database Queries
+- Simple SELECT: &lt; 50ms
+- Complex JOIN: &lt; 200ms
+- Aggregations: &lt; 300ms
+
+# Page Load (Web Vitals)
+- FCP (First Contentful Paint): &lt; 1.8s
+- LCP (Largest Contentful Paint): &lt; 2.5s
+- CLS (Cumulative Layout Shift): &lt; 0.1
+- FID (First Input Delay): &lt; 100ms
+</code></pre>
+<h3 id="82-performance-testing">8.2 Performance Testing</h3>
+<pre><code class="language-bash"># Load testing with k6
+# tests/load/api-test.js
+
+import http from 'k6/http';
+import { check } from 'k6';
+
+export let options = {
+  stages: [
+    { duration: '2m', target: 100 }, // Ramp up
+    { duration: '5m', target: 100 }, // Stay at 100 users
+    { duration: '2m', target: 0 },   // Ramp down
+  ],
+  thresholds: {
+    http_req_duration: ['p(95)&lt;300'], // 95% under 300ms
+    http_req_failed: ['rate&lt;0.01'],   // &lt; 1% errors
+  },
+};
+
+export default function () {
+  let res = http.get('https://dualtech1v1.com/api/supabase/rooms');
+  check(res, {
+    'status is 200': (r) =&gt; r.status === 200,
+    'response time &lt; 300ms': (r) =&gt; r.timings.duration &lt; 300,
+  });
+}
+</code></pre>
+<p><strong>Run tests:</strong></p>
+<pre><code class="language-bash">npm install -g k6
+k6 run tests/load/api-test.js
+</code></pre>
+<hr />
+<h2 id="9-deployment-frequency">9. Deployment Frequency</h2>
+<h3 id="91-target-cadence">9.1 Target Cadence</h3>
+<pre><code class="language-bash"># Production Deployments
+- Feature releases: 1-2x per week
+- Bug fixes: As needed (same day)
+- Security patches: Immediate
+- Database migrations: 1x per week (off-peak)
+
+# Preview Deployments
+- Every PR: Automatic
+- Every commit to PR: Automatic rebuild
+</code></pre>
+<h3 id="92-deployment-windows">9.2 Deployment Windows</h3>
+<pre><code class="language-bash"># Preferred deployment times (UTC)
+- Major releases: Tuesday-Thursday, 09:00-15:00
+- Minor releases: Any weekday, 09:00-17:00
+- Emergency fixes: Anytime
+
+# Avoid deployments:
+- Friday after 12:00 (weekend risk)
+- During high-traffic events
+- Major holidays
+</code></pre>
+<hr />
+<h2 id="10-rollback-procedures">10. Rollback Procedures</h2>
+<p>See <a href="../rollback/">rollback.md</a> for detailed procedures.</p>
+<p><strong>Quick rollback:</strong></p>
+<pre><code class="language-bash"># Automatic rollback on health check failure
+vercel rollback
+
+# Manual rollback
+vercel promote &lt;previous-deployment-url&gt; --prod
+</code></pre>
+<hr />
+<h2 id="11-documentation-requirements">11. Documentation Requirements</h2>
+<h3 id="111-required-documentation-for-deployments">11.1 Required Documentation for Deployments</h3>
+<pre><code class="language-bash"># Every major feature must include:
+- [ ] README.md update (if user-facing)
+- [ ] API documentation (if new endpoints)
+- [ ] Database migration (if schema changes)
+- [ ] Environment variable changes
+- [ ] Rollback procedure (if complex)
+- [ ] Testing instructions
+</code></pre>
+<h3 id="112-deployment-runbook">11.2 Deployment Runbook</h3>
+<pre><code class="language-markdown">## Feature: [Feature Name]
+
+**Deployment Date:** YYYY-MM-DD  
+**Deployed By:** [Name]  
+**Related PRs:** #123, #456
+
+### Changes
+- Added XYZ feature
+- Modified ABC endpoint
+- New database table: `new_table`
+
+### Pre-deployment
+- [x] Tests passing
+- [x] Database migration created
+- [x] Environment variables updated
+- [x] Team notified
+
+### Post-deployment
+- [x] Smoke tests passed
+- [x] Monitoring shows normal metrics
+- [x] No user reports of issues
+
+### Rollback Plan
+If issues occur: `vercel rollback` + restore DB from backup
+</code></pre>
+<hr />
+<h2 id="12-compliance-audit">12. Compliance &amp; Audit</h2>
+<h3 id="121-audit-logging">12.1 Audit Logging</h3>
+<pre><code class="language-bash"># All deployments logged automatically by:
+- GitHub Actions (workflow runs)
+- Vercel (deployment history)
+- Supabase (database change logs)
+
+# Query deployment history:
+vercel ls --json &gt; deployments.json
+</code></pre>
+<h3 id="122-change-approval-process">12.2 Change Approval Process</h3>
+<pre><code class="language-bash"># For production deployments:
+1. Developer creates PR
+2. Automated tests run
+3. Code review by 1+ team members
+4. PR approved
+5. Merge to main (triggers deployment)
+6. Automated health checks
+7. Manual verification within 15 minutes
+</code></pre>
+<hr />
+<h2 id="13-disaster-recovery">13. Disaster Recovery</h2>
+<h3 id="131-backup-strategy">13.1 Backup Strategy</h3>
+<pre><code class="language-bash"># Automated Backups (Supabase)
+- Hourly snapshots (last 24 hours)
+- Daily backups (last 7 days)
+- Weekly backups (last 4 weeks)
+
+# Manual Backups
+- Before major migrations
+- Before schema changes
+- Before bulk data operations
+
+# Application Backups (Vercel)
+- All deployments retained for 90 days
+- Git history for full recovery
+</code></pre>
+<h3 id="132-recovery-time-objectives">13.2 Recovery Time Objectives</h3>
+<pre><code class="language-bash"># RTO (Recovery Time Objective)
+- Application rollback: 5 minutes
+- Database restore: 30 minutes
+- Full disaster recovery: 2 hours
+
+# RPO (Recovery Point Objective)
+- Data loss tolerance: &lt; 1 hour (hourly backups)
+</code></pre>
+<hr />
+<h2 id="14-success-metrics">14. Success Metrics</h2>
+<h3 id="141-cicd-performance">14.1 CI/CD Performance</h3>
+<pre><code class="language-bash"># Target metrics:
+- Build time: &lt; 5 minutes
+- Test execution: &lt; 3 minutes
+- Deployment time: &lt; 2 minutes
+- Total PR → Production: &lt; 30 minutes
+
+# Reliability:
+- Deployment success rate: &gt; 95%
+- Rollback rate: &lt; 5%
+- Mean time to recovery: &lt; 15 minutes
+</code></pre>
+<h3 id="142-quality-metrics">14.2 Quality Metrics</h3>
+<pre><code class="language-bash"># Code quality:
+- Test coverage: &gt; 80%
+- Linting errors: 0
+- Type errors: 0
+- Security vulnerabilities: 0 high/critical
+
+# Performance:
+- Failed deployments: &lt; 5%
+- Build failures: &lt; 10%
+- Flaky tests: &lt; 2%
+</code></pre>
+<hr />
+<h2 id="15-continuous-improvement">15. Continuous Improvement</h2>
+<h3 id="151-monthly-review">15.1 Monthly Review</h3>
+<pre><code class="language-bash"># Analyze:
+- Deployment frequency
+- Failure rates
+- Rollback frequency
+- Build times
+- Test reliability
+
+# Actions:
+- Optimize slow tests
+- Fix flaky tests
+- Update documentation
+- Improve automation
+</code></pre>
+<h3 id="152-quarterly-goals">15.2 Quarterly Goals</h3>
+<pre><code class="language-bash">Q1 2025:
+- [ ] Achieve &lt; 3 minute build times
+- [ ] Implement automated performance testing
+- [ ] Zero production incidents from deployments
+- [ ] 90%+ test coverage on critical paths
+
+Q2 2025:
+- [ ] Implement blue-green deployments
+- [ ] Add automated security scanning
+- [ ] Integrate error tracking (Sentry)
+- [ ] Set up centralized logging
+</code></pre>
+<hr />
+<h2 id="appendix-cicd-checklist">Appendix: CI/CD Checklist</h2>
+<h3 id="pre-deployment-checklist">Pre-Deployment Checklist</h3>
+<pre><code class="language-bash">- [ ] All tests passing locally
+- [ ] Linting passes
+- [ ] TypeScript compiles without errors
+- [ ] Database migrations tested
+- [ ] Environment variables configured
+- [ ] PR approved by reviewer
+- [ ] No merge conflicts
+- [ ] Feature flagged (if risky)
+- [ ] Rollback plan documented
+- [ ] Team notified (if major release)
+</code></pre>
+<h3 id="post-deployment-checklist">Post-Deployment Checklist</h3>
+<pre><code class="language-bash">- [ ] Deployment succeeded
+- [ ] Health checks passing
+- [ ] No error spikes in logs
+- [ ] API response times normal
+- [ ] Database queries performing well
+- [ ] Realtime connections working
+- [ ] User-facing pages load correctly
+- [ ] Monitoring shows green status
+- [ ] No user reports of issues (15 min)
+- [ ] Deployment logged in runbook
+</code></pre>
+<hr />
+<h2 id="support-resources">Support &amp; Resources</h2>
+<ul>
+<li><strong>Vercel Docs:</strong> https://vercel.com/docs</li>
+<li><strong>GitHub Actions:</strong> https://docs.github.com/en/actions</li>
+<li><strong>Supabase CLI:</strong> https://supabase.com/docs/guides/cli</li>
+<li><strong>Next.js Deployment:</strong> https://nextjs.org/docs/deployment</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
