@@ -17,7 +17,7 @@ tout le contenu est enregistré dans des **fichiers Markdown (.md)** au lieu d�
 
 # ⚙️ Fonctionnement du site
 
-Chaque contribution est ajoutée dans le dossier `/content/`.  
+Chaque contribution est ajoutée dans le dossier `/docs/content/`.  
 Dès qu’un nouveau fichier Markdown est ajouté :
 
 1. Le système **CI/CD** (GitHub Actions) vérifie le contenu.  

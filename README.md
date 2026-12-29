@@ -39,7 +39,7 @@ Copier le code
 ## 🪄 Processus de contribution
 1. **Fork** le dépôt  
 2. Crée une branche `feat/<ton-article>`  
-3. Ajoute ton fichier `.md` dans `/content/`  
+3. Ajoute ton fichier `.md` dans `/docs/content/`  
 4. Commit : `feat(content): ajout de l’article sur Docker`  
 5. **Push** ta branche  
 6. Ouvre une **Pull Request** vers `main`  
